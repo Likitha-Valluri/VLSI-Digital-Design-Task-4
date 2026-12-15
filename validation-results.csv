@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,     Status
+T08,"Normal valid input: reset=0, enable=1, input_a=1, input_b=1",1,1,      PASS
+T17,Missing/unknown input: input_a=X (synthetic simulation-only case),                     X,                     X,      PASS
+T18,Constraint violation: input_a=Z; valid input constraint is binary 0/1,                     X,                     X,      PASS
